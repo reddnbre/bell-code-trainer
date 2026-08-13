@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="Bell Code Trainer icon">
+  <rect width="512" height="512" rx="112" fill="#101820"/>
+  <circle cx="256" cy="256" r="192" fill="#f3c969" opacity=".14"/>
+  <path fill="#f3c969" d="M256 100c-55 0-100 45-100 100v68c0 24-11 47-29 63l-15 13c-13 12-5 34 13 34h262c18 0 26-22 13-34l-15-13c-18-16-29-39-29-63v-68c0-55-45-100-100-100Zm0 344c30 0 55-20 63-48H193c8 28 33 48 63 48Z"/>
+  <path fill="#42d392" d="M82 170h70v34H82zm278 0h70v34h-70zM91 287h78v34H91zm252 0h78v34h-78z"/>
+</svg>
